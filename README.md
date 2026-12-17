@@ -2,7 +2,6 @@
 
 Aplicação web full stack para pesquisar cidades e consultar condições meteorológicas reais usando a API pública Open-Meteo.
 
-> **Antes de entregar:** preencha seu nome completo e matrícula abaixo. Revise o código, execute os testes e confirme que o repositório público está com o nome exato `academicWheater`.
 
 ## Identificação do aluno
 - Nome completo: João Lucas de Souza Gomes 
