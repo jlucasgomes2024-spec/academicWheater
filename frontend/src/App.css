@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#eaf1ff;background:#081426;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#17345a 0%,#0b1b31 42%,#081426 78%)}
+button,input{font:inherit}
+.page{width:min(100% - 40px,1000px);margin:auto;min-height:100vh;display:flex;flex-direction:column}
+.topbar{height:86px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Space Grotesk';font-weight:700;font-size:20px;letter-spacing:-.6px}
+.brand>span:last-child>span{color:#65c8ff}
+.brand-icon{width:38px;height:38px;display:grid;place-items:center;background:#1d4168;color:#75d0ff;border-radius:12px}
+.live-label{font-size:10px;letter-spacing:1.3px;color:#a9bad1;display:flex;gap:8px;align-items:center}
+.live-label i{width:7px;height:7px;border-radius:50%;background:#54e2a3;box-shadow:0 0 12px #54e2a3}
+.hero{text-align:center;padding:75px 0 38px}
+.eyebrow{font-size:10px;letter-spacing:2.5px;font-weight:700;color:#70c9ff;margin:0 0 13px}
+h1,h2{font-family:'Space Grotesk';letter-spacing:-1.7px}
+h1{font-size:clamp(36px,7vw,58px);line-height:1.1;margin:0}
+h1 span{color:#70c9ff}
+.subtitle{color:#a9bad1;font-size:15px;margin:18px 0 30px}
+.search-form{height:62px;width:min(100%,650px);margin:auto;background:#142943;border:1px solid #34506f;border-radius:15px;display:flex;align-items:center;padding:7px 8px 7px 18px;gap:12px;color:#8ca9c9;box-shadow:0 15px 45px #0003}
+.search-form input{background:transparent;border:0;outline:0;color:white;flex:1;min-width:0;font-size:14px}
+.search-form input::placeholder{color:#8195ad}
+.search-form button,.consult-button{border:0;border-radius:10px;background:#54baf2;color:#06182a;font-weight:700;padding:13px 20px;cursor:pointer}
+button:disabled{opacity:.65;cursor:wait}
+.city-results{width:min(100%,650px);margin:14px auto 0;padding:14px;background:#10243b;border:1px solid #294563;border-radius:15px;text-align:left}
+.results-title{font-size:12px;color:#9fb3ca;margin:0 0 8px}
+.city-option{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:12px 9px;border:1px solid transparent;border-radius:10px;background:transparent;color:#b9d5ed;cursor:pointer}
+.city-option:hover,.city-option.selected{background:#1b3858;border-color:#4b9fd2}
+.city-option span{display:flex;flex-direction:column;gap:3px;flex:1}
+.city-option strong{font-size:14px;color:#fff}
+.city-option small{font-size:11px;color:#9eb4cc}
+.coordinates{font-variant-numeric:tabular-nums}
+.consult-button{width:100%;margin-top:10px}
+.error-message{width:min(100%,650px);margin:15px auto 0;padding:13px 16px;background:#512c39;border:1px solid #a74e65;border-radius:10px;color:#ffdce4;text-align:left;font-size:13px}
+.weather-section{padding:36px 0 55px;animation:appear .35s ease}
+.section-heading{display:flex;align-items:center;justify-content:space-between}
+.section-heading h2{font-size:30px;margin:0 0 5px}
+.location{display:flex;align-items:center;gap:5px;color:#9fb3ca;font-size:13px;margin:0}
+.weather-symbol{color:#ffcf70;margin-right:30px}
+.main-weather{padding:27px 0 34px;text-align:center}
+.temperature{font-family:'Space Grotesk';font-size:clamp(76px,13vw,112px);font-weight:600;letter-spacing:-8px;line-height:1}
+.degree-unit{font-size:27px;color:#8da9c5;vertical-align:top;margin-left:8px}
+.main-weather p{font-size:19px;font-weight:600;margin:12px 0 5px}
+.main-weather small{color:#9fb3ca;font-size:13px}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.metric-card{padding:20px 17px;background:linear-gradient(145deg,#152d49,#102239);border:1px solid #294563;border-radius:15px;display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-height:160px}
+.metric-icon{width:36px;height:36px;border-radius:11px;display:grid;place-items:center}
+.metric-icon svg{width:19px}
+.blue{background:#1e4569;color:#70c9ff}.cyan{background:#164a58;color:#67e0e8}.purple{background:#3a3564;color:#b7a8ff}.orange{background:#59412e;color:#ffc17b}
+.metric-card>span{font-size:11px;color:#9fb3ca}
+.metric-card strong{font-family:'Space Grotesk';font-size:22px;letter-spacing:-.5px}
+.metric-card small{font-size:10px;color:#718ba7}
+.metric-card .time-value{font-size:14px;overflow-wrap:anywhere}
+.source-note{text-align:center;color:#7890aa;font-size:11px;margin-top:20px}
+footer{margin-top:auto;padding:25px 0;text-align:center;color:#647e9b;font-size:11px;border-top:1px solid #ffffff12}
+.spin{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.metrics-grid{grid-template-columns:repeat(2,1fr)}.hero{padding-top:55px}.coordinates{display:none}.metric-card{min-height:145px}}
+@media(max-width:420px){.page{width:min(100% - 26px,1000px)}.topbar{height:70px}.live-label{font-size:8px}.search-form{gap:8px;padding-left:12px}.search-form button{padding:12px}.section-heading h2{font-size:25px}}
